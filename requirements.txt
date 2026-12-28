@@ -1,6 +1,6 @@
 beautifulsoup4==4.15.0
 bcrypt==5.1.0
-croniter==8.0.0
+croniter==8.0.1
 Cython==3.3.2
 feedparser==6.0.14
 furl==2.1.4
@@ -10,7 +10,7 @@ jq==1.13.0
 jsonpath-ng==1.18.0
 lxml==6.2.1
 Pillow==13.0.0
-parsedatetime==2.6
+parsedatetime==2.7
 psutil==7.2.2
 pyhedrals==0.2.0
 pymediawiki==0.7.5
